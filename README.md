@@ -5,7 +5,7 @@ Je conçois des pipelines de données de bout en bout (**ETL, SQL/MySQL, Big Dat
 
 > 🎯 **Actuellement à la recherche d'un stage de fin d'études (PFE)** en **Data Analysis**, **Data Engineering** ou **Data Science**.
 
-[![LinkedIn]([https://img.shields.io/badge/LinkedIn-Mohammed--Elhabib-0A66C2?style=flat&logo=linkedin&logoColor=white](https://www.linkedin.com/in/mohammed-elhabib-el-ouahidy-8609993b9?utm_source=share_via&utm_content=profile&utm_medium=member_android))](https://www.linkedin.com/in/mohammed-elhabib)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammed--Elhabib-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-elhabib-el-ouahidy-8609993b9)
 [![Email](https://img.shields.io/badge/Email-mohammedelhabib236%40gmail.com-C25338?style=flat&logo=gmail&logoColor=white)](mailto:mohammedelhabib236@gmail.com)
 [![Location](https://img.shields.io/badge/Maroc-Data%20%26%20BI-14534E?style=flat)](#)
 
@@ -38,4 +38,4 @@ Je conçois des pipelines de données de bout en bout (**ETL, SQL/MySQL, Big Dat
 
 ---
 
-*N'hésitez pas à explorer mes dépôts ou à me contacter sur [LinkedIn](https://www.linkedin.com/in/mohammed-elhabib) pour échanger autour d'opportunités de stage PFE ou de projets Data !*
+*N'hésitez pas à explorer mes dépôts ou à me contacter sur [LinkedIn](https://www.linkedin.com/in/mohammed-elhabib-el-ouahidy-8609993b9) pour échanger autour d'opportunités de stage PFE ou de projets Data !*
