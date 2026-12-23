@@ -1,9 +1,9 @@
-# Bonjour, je suis Mohammed-Elhabib El Ouahidy 👋
+# Bonjour, je suis Mohammed-Elhabib El Ouahidy 
 
 **Étudiant en 3ᵉ année de Bachelor en Science des Données à l'ESTK (Université Cadi Ayyad)**, après un DUT en Ingénierie des Données.  
 Je conçois des pipelines de données de bout en bout (**ETL, SQL/MySQL, Big Data PySpark/Hadoop**), des modèles de **Machine Learning (Scikit-learn)** et des tableaux de bord décisionnels (**Power BI & Flask**).
 
-> 🎯 **Actuellement à la recherche d'un stage de fin d'études (PFE)** en **Data Analysis**, **Data Engineering** ou **Data Science**.
+>  **Actuellement à la recherche d'un stage de fin d'études (PFE)** en **Data Analysis**, **Data Engineering** ou **Data Science**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammed--Elhabib-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-elhabib-el-ouahidy-8609993b9)
 [![Email](https://img.shields.io/badge/Email-mohammedelhabib236%40gmail.com-C25338?style=flat&logo=gmail&logoColor=white)](mailto:mohammedelhabib236@gmail.com)
